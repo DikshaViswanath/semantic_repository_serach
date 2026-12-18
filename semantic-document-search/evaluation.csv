@@ -1,0 +1,4 @@
+Test,Expected behavior,Actual behavior
+T01,Eight records have IDs and metadata; search returns ordered IDs and scores,Executed: loaded 8 records; six query types run; top-three results include IDs and numeric scores. See query_output.txt.
+T02,Upsert and deletion are verified by a query; zero vectors are handled,Executed unit tests: stable-ID upsert retained 2 records; deletion removed the ID from results; zero-vector cosine returned 0.0.
+T03,"Six query outcomes are documented, including paraphrase and unrelated query","Executed lexical demo for exact, synonym, misspelling, out-of-domain, rare course code, and paraphrase queries. See query_output.txt."

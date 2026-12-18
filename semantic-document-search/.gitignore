@@ -1,0 +1,9 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.cache/
+model_cache/
+sentence_transformers/

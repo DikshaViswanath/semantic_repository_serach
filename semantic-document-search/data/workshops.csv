@@ -1,0 +1,9 @@
+id,title,category,date,course_code,description
+W01,Python for Data Analysis,Programming,2026-07-10,PY201,Learn Python fundamentals for cleaning datasets using pandas and creating charts for practical data analysis.
+W02,Building REST APIs with Flask,Web Development,2026-07-15,WB310,Create backend web services with Flask routes request handling JSON responses and API testing.
+W03,Introduction to Cybersecurity,Security,2026-07-18,CS105,Understand phishing password safety network threats and basic methods for protecting computers and online accounts.
+W04,Machine Learning Foundations,Artificial Intelligence,2026-07-22,AI220,Explore supervised learning classification regression model training and evaluation with beginner friendly examples.
+W05,Cloud Computing with AWS,Cloud,2026-07-25,CL410,Deploy applications to the cloud and learn about virtual machines object storage identity and basic AWS services.
+W06,UI UX Design Sprint,Design,2026-07-28,UX115,Practice user research wireframes prototypes accessibility and usability testing for digital products.
+W07,Database Design and SQL,Data,2026-08-02,DB205,Learn relational database concepts table relationships SQL queries joins indexing and normalization.
+W08,Git and Collaborative Development,Developer Tools,2026-08-05,GT099,Use version control branches commits pull requests and code reviews to collaborate on software projects.
